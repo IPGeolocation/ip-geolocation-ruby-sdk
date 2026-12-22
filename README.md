@@ -365,22 +365,22 @@ end
 ## Frequently Asked Questions
 
 <details>
-<summary><strong>Can I pass a plain hash instead of a request object?</strong></summary>
+<summary><strong>Can I Pass a Plain Hash Instead of a Request Object?</strong></summary>
 Yes. All client methods accept either the typed request object or a plain hash with the same keys.
 </details>
 
 <details>
-<summary><strong>How do I look up my own public IP?</strong></summary>
+<summary><strong>How Do I Look Up My Own Public IP?</strong></summary>
 Call <code>lookup_ip_geolocation</code> with no <code>ip</code> value.
 </details>
 
 <details>
-<summary><strong>How do I get XML?</strong></summary>
+<summary><strong>How Do I Get XML?</strong></summary>
 Use the raw methods with <code>output: IpgeolocationSdk::ResponseFormat::XML</code>.
 </details>
 
 <details>
-<summary><strong>How do I read bulk errors?</strong></summary>
+<summary><strong>How Do I Read Bulk Errors?</strong></summary>
 Check <code>result.success?</code>. Success items use <code>result.data</code>. Error items use <code>result.error.message</code>.
 </details>
 
